@@ -1,4 +1,4 @@
-# Movie Watchlist
+# ReelTrack
 
 A personal full-stack movie collection built with React, Express, and JSON file storage.
 

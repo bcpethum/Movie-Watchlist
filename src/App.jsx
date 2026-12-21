@@ -95,7 +95,7 @@ function AppShell() {
       <aside className={`sidebar ${mobileNav ? 'open' : ''}`}>
         <div className="brand">
           <div className="brand-mark"><span /></div>
-          <span>Movie Watchlist</span>
+          <span>ReelTrack</span>
           <button className="icon-button close-nav" onClick={() => setMobileNav(false)}><X size={18} /></button>
         </div>
         <nav onClick={() => setMobileNav(false)}>
